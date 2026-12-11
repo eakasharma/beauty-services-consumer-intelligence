@@ -1,0 +1,20 @@
+# === STRICT DPDP PRIVACY & FINANCIAL FIREWALL ===
+data/private_vault/
+*.duckdb
+*.duckdb.wal
+*raw_pos*
+*client_pii*
+*consent_ledger*
+*gstin*
+.env
+.env.*
+
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+_site/
+reports/*_files/
+*.egg-info/

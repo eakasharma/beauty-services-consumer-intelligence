@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "salon-intel"
+version = "0.1.0"
+description = "DPDP-Compliant Consumer Intelligence, Post-Sep 2025 GST Unit Economics, and Growth Strategy Engine for Indian Beauty Services"
+authors = [{ name = "Eaka Sharma" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "pandera>=0.20.4",
+    "pyarrow>=17.0.0",
+    "scipy>=1.14.0",
+    "pydantic>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.7.0",
+]
+ml = [
+    "sdv>=1.17.0",
+    "sdmetrics>=0.16.0",
+    "scikit-learn>=1.5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
