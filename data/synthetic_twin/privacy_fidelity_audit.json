@@ -1,0 +1,23 @@
+{
+  "dpdp_compliance_statement": "Synthetic twin generated independently/parametrically with zero real PII. Pseudonymized real records remain strictly offline inside .gitignored private_vault.",
+  "normalized_wasserstein_distance": {
+    "total_spend_inr": 0.0639,
+    "avg_line_inr": 0.0682,
+    "total_discount_inr": 0.061,
+    "weekday_ratio": 0.041,
+    "tenure_days": 0.0728,
+    "recency_days": 0.0488
+  },
+  "jensen_shannon_distance": {
+    "primary_channel": 0.0487,
+    "primary_payment": 0.0163,
+    "rebook_stage": 0.007
+  },
+  "dcr_privacy_audit": {
+    "dcr_median": 0.4187,
+    "dcr_p05": 0.0882,
+    "exact_record_match_rate": 0.0,
+    "passes_privacy_gate": true
+  },
+  "passes_fidelity_gate": true
+}
