@@ -1,0 +1,33 @@
+---
+title: "Consumer Research & Pricing Science Report"
+subtitle: "Cochran FPC Sampling, Behavioral-Bias Calibrated Pricing & MuRIL/Hinglish ABSA"
+author: "Eaka Sharma | Case Study"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA)
+
+- **Situation:** Post-22 September 2025 GST restructuring (5% without ITC) lowered tax-inclusive salon checkout bills by ~11% while simultaneously compressing backbar margins on chemical hair treatments by up to -4.7 pp.
+- **Complication:** Naive willingness-to-pay surveys overestimate real payment by **21% on average** (and **28% on specialty services**), while English-only sentiment tools miss code-mixed Hinglish reviews - the primary voice-of-customer channel in urban Indian salons.
+- **Question:** What exact price corridors maximize post-GST contribution margin without triggering volume collapse, and which operational friction points drive client churn?
+- **Answer:** Combining **Cochran FPC sampling**, **Van Westendorp + Newton-Miller-Smith + Gabor-Granger** calibrated by `1/1.21` (general) and `1/1.28` (specialty), and **Cohen's kappa-audited Hinglish ABSA** identifies a safe **+3% to +5% selective repricing window** on inelastic chemical services while pinpointing **weekend wait times** as the #1 controllable detractor.
+
+---
+
+## 1. Statistically Defensible SMB Sampling Strategy (Cochran FPC)
+
+Because single-outlet Indian salons typically maintain 250–1,000 active clients, remote WhatsApp surveys (30% completion) cannot hit ±5% margin of error without exceeding the entire customer base. We explicitly design for **assisted in-salon checkout capture (>65% completion)** targeting **±7% MoE at 95% confidence** after a 10% Van Westendorp price-order discard allowance.
+
+## 2. Calibrated Pricing Science: Defeating Hypothetical Bias
+
+- **Monotonicity Filter:** Respondents violating `Too Cheap < Cheap < Expensive < Too Expensive` are automatically logged and discarded before curve estimation.
+- **NMS Revenue Optimization:** Triangular purchase-probability interpolation translates Likert intent into revenue-maximizing price points with 95% bootstrap confidence intervals.
+- **Hypothetical-Bias Adjustment:** Raw survey optima are divided by **1.21** (routine skin/haircare) or **1.28** (specialty chemical/bridal treatments) before recommending live price tests, ensuring proposed menu adjustments stay comfortably inside the post-September 2025 checkout tax-savings buffer.
+
+## 3. Hinglish Aspect-Based Sentiment Analysis (ABSA) Audit
+
+Reviews are decomposed at clause boundaries across six operational axes (`service_quality`, `hygiene_ambience`, `staff_behavior`, `wait_time_scheduling`, `pricing_value`, `product_authenticity`) so mixed reviews (*"Hair spa bahut accha tha but waiting time thoda zyada laga"*) credit service quality while flagging scheduling delays. Every aspect passes our **Landis & Koch (1977)** inter-rater reliability gate (**Cohen's $\kappa \ge 0.70$**) against a dual-annotated gold set.

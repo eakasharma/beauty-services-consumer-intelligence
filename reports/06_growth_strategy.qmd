@@ -1,0 +1,38 @@
+---
+title: "Growth Strategy & 30-60-90 Implementation Roadmap"
+subtitle: "Utilization-First Operating Leverage, Guiltinan Mixed Bundling & Commercial Execution SOPs"
+author: "Eaka Sharma | Case Study"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA)
+
+- **Situation:** Fixed salon lease costs (carrying 18% unrecoverable GST post-22 September 2025) and base stylist salaries remain sunk regardless of weekday footfall.
+- **Complication:** Raising headline menu prices while weekday chair utilization sits below 50% accelerates client defection to at-home aggregators without solving fixed-cost under-absorption.
+- **Question:** In what exact sequence should capital-light growth levers be executed over 90 days to maximize post-GST EBITDA while defending service quality?
+- **Answer:** Executing a **Utilization-First Sequence** - (1) WhatsApp 48h/24h anti-inflation rebook confirmations, (2) Tue–Thu Guiltinan mixed bundles, (3) GBP + Panchang *muhurat* SEO, (4) quarterly memberships, and (5) gram-scale backbar dosing with selective +3–5% chemical repricing - unlocks **3.9× to 5.3× illustrative EBITDA leverage** before expanding physical chair count.
+
+---
+
+## Commercial Transparency Separation Matrix (the project scope Mandate)
+
+| Strategic Recommendation | Live 60–90 Day Pilot Scope (Pre-Registered) | Verified Post-Pilot Outcome (Post-Pilot Evaluation) |
+| :--- | :--- | :--- |
+| **1. WhatsApp 48h/24h Anti-Inflation SOP** | Deploy DPDP-consented automated confirmations on 100% of 1st-rebook treatment cohort vs. randomized holdout | *Evaluated post-pilot* |
+| **2. Off-Peak Mixed Bundles (Guiltinan)** | Restrict *Color+Olaplex* & *Facial+De-Tan* (10% bundle savings) strictly to Tue–Thu 11 AM–4 PM | *Evaluated post-pilot* |
+| **3. Quarterly Prepaid Care Memberships** | Launch 3-visit Skin/Hair care pass to Regular High-Frequency cohort | *Evaluated post-pilot* |
+| **4. Post-GST Backbar Dosing & Precision Pricing** | Introduce gram scales on Color/Keratin bowls + test +3–5% menu calibration inside tax buffer | *Evaluated post-pilot* |
+| **5. GBP + Panchang Muhurat Discovery** | Complete GBP menu upload, >85% owner review replies, Reserve-with-Google & Wedding Muhurat page | *Evaluated post-pilot* |
+| **6. CM-PACH Stylist Commission Realignment** | Shift variable bonus weight toward completed rebooks, add-on attachment, and backbar adherence | *Pending Phase 2 Post-Pilot Rollout (Days 61–90)* |
+
+---
+
+## 30-60-90 Day Operational Execution RACI & SOP Checklist
+
+- **Days 1–30 (Stabilize & Fill Idle Chairs):** Lock Git-committed Experiment Charter; deploy bilingual DPDP Rule 3 checkout consent QR; launch 48h/24h WhatsApp confirmation workflow; release Tue–Thu off-peak mixed bundles.
+- **Days 31–60 (Lock In Habit & Defend GST Margins):** Roll out quarterly care memberships to 2nd+ rebook clients; deploy gram-scale chemical dosing logs; publish 2026–2027 Panchang Bridal Muhurat landing page.
+- **Days 61–90 (Audit, Scale & Institutionalize):** Run post-pilot causal evaluation (CUPED + Bayesian Beta-Binomial + `CausalImpact` BSTS); align stylist bonuses to CM-PACH; archive `v1.0.0` with signed Owner Verification Letter and Zenodo DOI.

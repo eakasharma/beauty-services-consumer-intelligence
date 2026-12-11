@@ -1,0 +1,28 @@
+---
+title: "Before-and-After Causal Performance Report"
+subtitle: "Defeating the SMB Power Trap via CUPED, Bayesian Decision Theory & Panchang-Controlled ITS"
+author: "Eaka Sharma | Case Study"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA)
+
+- **Situation:** the project scope rightly insists on measuring before-and-after commercial impact across six KPIs - Monthly Revenue, ATV, Repeat Booking Rate, Acquisition, Utilization, and CSAT - illustrating a +8 pp repeat-booking lift (30% → 38%).
+- **Complication:** Exact statistical power analysis proves that detecting a +8 pp lift at 80% frequentist power ($\alpha=0.05$) requires **1,098 clients** (549/arm) - exceeding most single-outlet Indian salons - while naive before/after comparisons are confounded by shifting Hindu wedding *muhurat* dates and unconfirmed checkout rebook cancellations.
+- **Question:** How do we deliver completed-visit causal attribution on realistic SMB sample sizes without overclaiming p-values or falling for calendar inflation?
+- **Answer:** We deploy a **Git-locked Pre-Registered Three-Tier Causal Framework**: (1) **CUPED** variance reduction (cutting required sample sizes up to 49%) paired with **Bayesian Beta-Binomial** decision certainty ($P(p_T > p_C) \ge 92\%$, expected loss $\le 0.19\text{ pp}$ at $n=150\text{–}200/\text{arm}$); (2) **Panchang-controlled Interrupted Time Series** for store-wide interventions; and (3) **completed-visit, post-GST net contribution accounting** attested by a signed Owner Verification Letter.
+
+## Six-KPI Before-and-After Accountability Scorecard
+
+| KPI (the project scope) | Baseline (Indexed / %) | Live Pilot Result *Post-pilot indexed result* | Attribution Method | Verification Rule |
+| :--- | :---: | :---: | :--- | :--- |
+| **1. Monthly Revenue** | Index 100.0 | *Populated at 60–90d Pilot Close* | Panchang-Controlled ITS | Net of discounts & 5% GST |
+| **2. Average Transaction Value (ATV)** | Index 100.0 | *Populated at 60–90d Pilot Close* | Stratified Pre/Post Diff | Completed invoices only |
+| **3. Repeat Booking Rate** | 30.0% Baseline | *CUPED + Bayesian Posterior* | Stratified RCT + CUPED | **Completed visits only** (defeats 72% 1st-rebook trap) |
+| **4. Customer Acquisition** | GBP / Walk-in Baseline | *GBP + Reserve Attribution* | Channel Cohort Tracking | Deduplicated first-time tokens |
+| **5. Off-Peak Chair Utilization** | 49.0% Frontier Baseline | *Tue–Thu 11 AM–4 PM Delta* | 7×10 Capacity Heatmap | Booked ÷ Available Chair-Hours |
+| **6. Customer Satisfaction (CSAT)** | 4.4 / 5.0 Baseline | *CSAT + Hinglish ABSA Shift* | Pre/Post VoC Audit | Dual-rater Cohen's $\kappa \ge 0.70$ |

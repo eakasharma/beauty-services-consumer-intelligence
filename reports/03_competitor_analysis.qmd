@@ -1,0 +1,33 @@
+---
+title: "Hyperlocal Competitor Analysis"
+subtitle: "3-Tier Catchment Parity, GBP Trust Velocity & At-Home Aggregator Moat Audit"
+author: "Eaka Sharma | Case Study"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA)
+
+- **Situation:** Indian urban beauty demand within a 2–3 km catchment is contested simultaneously by high-overhead national chains (Lakmé Salon, Naturals, Green Trends), app-based at-home aggregators (Urban Company, Yes Madam), and fragmented neighborhood parlours.
+- **Complication:** At-home apps undercut salon prices by ~15%–28% on routine grooming (threading, waxing, basic cleanups) and captured 30%–100% festive growth surges, while organized chains capture recurring spend through structured memberships and high-velocity Google Business Profiles - leaving mid-tier independent salons squeezed from both ends.
+- **Question:** Where does the client salon hold an enforceable competitive moat, and what white-space positioning maximizes EBITDA without entering a margin-destroying price war?
+- **Answer:** Benchmarking nine anonymized catchment players across checkout-normalized pricing and GBP Trust Velocity reveals a clear **Value-Quality White Space** (Price Parity 95–110, Trust Score ≥75). The client salon should refuse price wars on commodity waxing/threading, aggressively expand high-moat studio services (Bridal, Global Color/Balayage, Keratin, Olaplex Spa), and close its digital gap via GBP response discipline, online booking, and membership tiering.
+
+---
+
+## 1. Three-Tier Competitive Architecture (2–3 km Radius)
+
+1. **Tier 1 - Organized Chains (Price Parity ~115–138):** Command +18% to +40% price premiums backed by memberships, online booking, and 500–900+ GBP reviews, but carry heavy franchise royalties (8–15%) and lease overheads.
+2. **Tier 2 - At-Home Tech Aggregators (Price Parity ~75–85):** Dominate convenience and review velocity on routine essentials, yet lack studio ventilation, wash stations, and chemical treatment infrastructure for Balayage, Keratin, and high-ticket Studio Bridal.
+3. **Tier 3 - Local Independent Peers (Price Parity ~75–112):** Under-invested in online booking, membership retention, and GBP owner engagement - creating immediate digital leapfrog opportunities.
+
+## 2. Strategic White-Space & Competitive Response Matrix
+
+| Competitive Threat | Vulnerable / Contested SKUs | Wrong Strategic Reaction | Recommended Response |
+| :--- | :--- | :--- | :--- |
+| **At-Home Apps undercutting routine grooming** | Threading (₹395/hr), Rica Waxing (₹934/hr) | Discount standalone waxing to match app promos | Treat essentials strictly as traffic hooks; attach high-CM-PACH express skin/hair add-ons |
+| **National Chains locking in repeat clients** | Facials, Hair Spas, Color maintenance | Match chain CAPEX or deep franchise discounts | Launch capital-light quarterly membership + WhatsApp 48h/24h confirmation SOPs at 15–25% lower checkout cost than chains |
+| **Local Peers competing on walk-in price** | Basic Haircuts & Cleanups | Cut menu rates across the board | Win GBP Trust Velocity (>85% owner response rate, Reserve with Google, verified hygiene reels) to own the Value-Quality White Space |

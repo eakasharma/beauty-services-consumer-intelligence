@@ -1,0 +1,58 @@
+---
+title: "Business Diagnostic Report"
+subtitle: "Commercial, Capacity & Post-September 2025 GST Unit-Economics Audit"
+author: "Eaka Sharma | Case Study"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA Framework)
+
+- **Situation:** India's beauty salon ecosystem is expanding rapidly toward USD 19.77 billion by 2031 (7.85% CAGR) alongside ₹59,000 crore in establishment-level salon turnover across ~20 lakh outlets, yet outlet-level profitability varies starkly - urban staffed salons average ₹8.3 lakh/year (~29% staff wage share) while high-overhead chains such as Enrich posted ~₹16 lakh per-outlet losses in FY25.
+- **Complication:** Independent urban salons now face a simultaneous triple squeeze: (1) India's **22 September 2025 GST restructuring (5% without Input Tax Credit)** compressed margins by up to **-4.7 percentage points** on consumable-intensive chemical hair treatments; (2) app-based at-home aggregators (Urban Company, Yes Madam) are siphoning routine grooming footfall; and (3) unmonitored weekday chair-hour capacity sits idle while unconfirmed checkout rebookings risk severe cancellation inflation.
+- **Question:** Where are the exact structural profit leaks across customer demand, pricing, service mix, retention, and chair capacity - and which levers yield the highest capital-light EBITDA impact before touching headline menu prices?
+- **Answer:** Auditing all eight operational pillars via a DPDP-compliant DuckDB/Pandera pipeline reveals that **chair-hour yield (CM-PACH) and weekday midday utilization - not gross revenue or headline percentage margin - govern outlet profitability**. Sequencing off-peak utilization recovery, high-CM-PACH service bundling, and WhatsApp rebooking verification before selective chemical-service repricing establishes a defensible commercial foundation.
+
+---
+
+## 1. MECE Eight-Pillar Business Diagnostic Framework
+
+| Diagnostic Pillar | Analytical Question | Primary Metric & Data Contract | Benchmark / Diagnostic Threshold |
+| :--- | :--- | :--- | :--- |
+| **1. Customers** | Who drives revenue and how concentrated is spend? | Active client count, age/occasion cohort mix, Pareto spend share (`pos_transactions`) | Compare vs. Zenoti directional frontier (42% repeat clients generating 80% of revenue) |
+| **2. Services** | Which SKUs create profit per chair-hour vs. capacity drag? | **CM-PACH (₹/chair-hr)** & chair-hour consumption (`service_catalog` + `pos_transactions`) | Separate High-Yield (>₹1,200/hr) from Low-Yield (<₹500/hr) capacity blockers |
+| **3. Pricing** | How did the 22 Sep 2025 GST shift alter net margin & checkout price? | Pre- vs. Post-GST Contribution Margin %, ITC Margin Drag (pp), Checkout Tax Buffer | Flag SKUs with ITC drag > 3.5 pp for gram-dosing & selective repricing |
+| **4. Revenue & Capacity** | When do paid chairs and stylists sit idle? | 7-Day × 10-Hour Utilization Heatmap & RevPACH (`capacity_schedule`) | Compare vs. Zenoti directional median (49%) and top-10% frontier (76%) |
+| **5. Retention** | Are checkout rebooks converting into completed visits? | 30/60/90-day completed repeat rate & stage-wise cancellation rate | Detect Calendar Inflation (directional risk: 72% 1st-rebook cancellation vs. 4% on 2nd+) |
+| **6. Acquisition** | Which channels bring high-LTV vs. one-time discount clients? | First-visit channel mix (Walk-in, GBP, Instagram, Referral, WhatsApp) & 90-day stickiness | Track Google Business Profile share (directional Reserve-with-Google benchmark: 25% new clients) |
+| **7. Competition** | Where is the outlet exposed to at-home apps vs. chains? | 2–3 km 3-tier catchment price-parity index (see Competitor Analysis report) | Defend physical moats (chemical hair, studio bridal, medi-facials) vs. routine convenience SKUs |
+| **8. Satisfaction** | What drives detractors across English & Hinglish reviews? | Realized CSAT distribution & complaint taxonomy (see Consumer Research ABSA report) | Isolate controllable operational defects (wait time, hygiene, pricing transparency) |
+
+---
+
+## 2. Structural Profit Leak #1: Post-September 2025 GST & CM-PACH Paradox
+
+Under the 56th GST Council decision effective **22 September 2025**, GST-registered salon services (SAC 999721, 999722, 999723; annual turnover >₹20 lakh) shifted from 18% with ITC to **5% without ITC**. While customer checkout bills fell ~11%, forfeiting 18% ITC on professional backbar consumables created asymmetric margin erosion:
+
+| Service SKU | SAC Code | Net Price (₹) | Duration (hrs) | Pre-GST CM (%) | Post-GST CM (%) | ITC Margin Drag (pp) | Post-GST CM-PACH (₹/hr) | Diagnostic Classification |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **HD Bridal Makeup Package** | 999722 | ₹18,000 | 4.00 | 66.7% | 64.3% | -2.4 pp | **₹2,892/hr** | Tier-1 Anchor (Protect Peak Slots) |
+| **Signature Facial / Cleanup** | 999722 | ₹2,200 | 1.00 | 60.9% | 57.5% | -3.4 pp | **₹1,264/hr** | Tier-1 Core Profit Engine |
+| **Full Arms + Legs Waxing (Rica)** | 999722 | ₹1,200 | 0.75 | 61.7% | 58.4% | -3.3 pp | **₹934/hr** | Tier-2 High-Velocity Cash Cow |
+| **Global Hair Color / Balayage** | 999721 | ₹4,500 | 2.50 | 49.4% | 44.8% | **-4.6 pp** | **₹807/hr** | **GST Squeeze Risk** (Bundle + Dose Control) |
+| **Keratin / Hair Botox Treatment** | 999721 | ₹5,500 | 3.00 | 48.6% | 43.9% | **-4.7 pp** | **₹805/hr** | **GST Squeeze Risk** (Reprice within Tax Buffer) |
+| **Women's Haircut & Blowdry** | 999721 | ₹800 | 0.75 | 69.4% | 68.4% | -1.0 pp | **₹729/hr** | Entry Hook / Cross-Sell Gateway |
+| **Eyebrow Threading / Upper Lip** | 999722 | ₹100 | 0.20 | 80.0% | 79.1% | -0.9 pp | **₹395/hr** | Traffic Driver Only (Never Optimize Alone) |
+
+*Note: Table reflects the calibrated mid-tier urban GST-registered benchmark model; in the Private Execution Instance, `run_business_diagnostic()` automatically substitutes exact client POS pricing, HSN consumable rates, and GST registration status.*
+
+---
+
+## 3. Confidentiality & Reproducibility Disclosure (3-Tier Protocol)
+
+- **Tier A (Public Code & Synthetic Twin):** All Pandera schemas, DuckDB SQL queries, GST unit-economics modules, and `pytest` CI tests execute openly on `data/synthetic_twin/`.
+- **Tier B (Indexed Client Outcomes):** Real client outlet financial trends are rendered exclusively as Base-100 indexed trajectories and percentage ratios (`publish_indexed_only=True`).
+- **Tier C (Private Local Vault):** Raw INR invoices, client phone numbers, GSTIN, and DPDP consent ledgers remain strictly offline inside `.gitignore`d encrypted storage (`data/private_vault/`).

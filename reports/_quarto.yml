@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: ../_site
+
+website:
+  title: "Beauty Services Consumer Intelligence & Growth Strategy"
+  navbar:
+    left:
+      - href: 01_business_diagnostic.qmd
+        text: "Diagnostic"
+      - href: 02_consumer_research.qmd
+        text: "Consumer Research"
+      - href: 03_competitor_analysis.qmd
+        text: "Competitors"
+      - href: 04_customer_segmentation.qmd
+        text: "CLV & Segments"
+      - href: 05_ai_analytical_prototype.qmd
+        text: "Analytics Engine"
+      - href: 06_growth_strategy.qmd
+        text: "Growth Strategy"
+      - href: 07_before_after_performance.qmd
+        text: "Impact Evaluation"
+
+format:
+  html:
+    theme: cosmo
+    toc: true

@@ -1,0 +1,17 @@
+---
+title: "AI-Assisted Analytical Prototype"
+subtitle: "Panchang Demand Forecasting, Kulczynski Basket Mining & Read-Only SQL SQL Copilot"
+author: "Eaka Sharma | Portfolio"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA)
+
+- **Situation:** Standalone consulting decks decay within weeks unless the salon owner has a repeatable decision tool for staffing, bundling, and retention triage.
+- **Complication:** Off-the-shelf student AI prototypes fail in Indian SMB retail due to three recurring technical defects: MAPE division-by-zero on weekly salon off-days, prevalence-skewed Apriori rules recommending low-margin threading add-ons, and LLM arithmetic hallucinations.
+- **Question:** How can AI assist commercial decision-making while enforcing strict mathematical verification, Indian calendar awareness, and DPDP privacy guardrails?
+- **Answer:** We engineered a modular four-part prototype combining a **Panchang-aware demand forecaster** (benchmarked via rolling-origin MASE), a **null-invariant Kulczynski + post-GST CM basket engine**, a **read-only SQL Pydantic deterministic DuckDB SQL copilot** (passing a 30-query CI Golden Eval at 100%), and full **C4 + ADR architecture documentation**.

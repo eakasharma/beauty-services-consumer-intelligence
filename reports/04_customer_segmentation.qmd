@@ -1,0 +1,33 @@
+---
+title: "Customer Segmentation & Probabilistic CLV Report"
+subtitle: "Bayesian BG/NBD + Gamma-Gamma CLV, 90-Day Holdout Audit & Post-GST Commercial Playbooks"
+author: "Eaka Sharma | Case Study"
+date: "2026-12"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Executive Summary (SCQA)
+
+- **Situation:** Repeat clientele drive disproportionate revenue across urban salons (aligning with Zenoti's directional frontier where 42% repeat clients generate 80% of sales), yet most SMB owners broadcast untargeted blanket discounts to their entire WhatsApp contact list.
+- **Complication:** Blanket discounting destroys post-September 2025 GST contribution margins by subsidizing price-inelastic regular clients while failing to rescue lapsed high-value guests or stabilize first-time bookings.
+- **Question:** How should the salon segment its client base using forward-looking lifetime value - not just backward-looking recency - and what promotional discount ceilings protect post-GST EBITDA?
+- **Answer:** Coupling **Bayesian BG/NBD + Gamma-Gamma CLV** (validated on a 90-day temporal holdout) with **100-iteration Bootstrap ARI-audited behavioral clustering** partitions clients into five actionable personas with explicit discount ceilings (**5% max for Premium** up to **15% strictly for lapsed reactivation**), preserving a **≥30% post-offer contribution margin floor** across every tier.
+
+---
+
+## 1. Why Probabilistic CLV Beats Static RFM Scoring
+
+Traditional RFM heuristics misclassify a client who booked a single ₹18,000 HD Bridal package 4 months ago alongside a lapsed ₹100 threading walk-in. By modeling individual purchase velocity ($\lambda$) and post-visit dropout probability ($p$) jointly with Gamma-Gamma spend shrinkage - and exposing 95% credible intervals - the salon allocates retention budget strictly toward clients with high recoverable 12-month post-GST contribution margin.
+
+## 2. Five Commercial Personas & Post-GST Discount Ceilings
+
+| Commercial Persona | Core Behavioral Signal | Max Discount Ceiling | Commercial Action Playbook |
+| :--- | :--- | :---: | :--- |
+| **Premium-Service** | Top-quartile 12m CM-CLV; Bridal/Skin/Chemical high-CM-PACH mix | **5%** | Zero headline price cuts; priority weekend booking & complimentary express add-on |
+| **Regular High-Frequency** | High visit cadence & `p_alive ≥ 0.55` | **8%** | Migrate to quarterly prepaid care membership; automated 48h/24h WhatsApp confirmations |
+| **Price-Sensitive** | Above-median discount redemption ratio | **12%** | Fence strictly into Tue–Thu 11 AM–4 PM off-peak mixed bundles (protect weekend capacity) |
+| **Occasional / At-Risk** | Low `p_alive` or seasonal/festive-only visits | **15%** | Single-use 14-day WhatsApp reactivation offer anchored on Signature Facial / Hair Spa |
+| **New Customers** | 1st visit within last 90 days | **10%** | Checkout 2nd-visit rebook perk backed by WhatsApp reminder to defeat 1st-rebook cancellations |
