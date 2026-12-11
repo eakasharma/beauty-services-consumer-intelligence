@@ -1,5 +1,11 @@
 # AI-Powered Consumer Intelligence & Business Growth Strategy for a Beauty Services Business
 
+[![CI](https://github.com/eakasharma/beauty-services-consumer-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/eakasharma/beauty-services-consumer-intelligence/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/github/1492460609.svg)](https://doi.org/10.5281/zenodo.25085628)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**Reports:** [Quarto Site](https://eakasharma.github.io/beauty-services-consumer-intelligence/) | **Interactive App:** [Streamlit Dashboard](https://beauty-services-consumer-intelligence.streamlit.app) | **Archival Record:** [Zenodo DOI](https://doi.org/10.5281/zenodo.25085628)
+
 Analytics, unit-economics modeling, and decision-support toolkit for urban Indian beauty salons. Built around India's post-22 September 2025 GST structure (5% without Input Tax Credit on salon services) and designed for compliance with the DPDP Act, 2023 and DPDP Rules, 2025.
 
 ## Privacy & Data Separation

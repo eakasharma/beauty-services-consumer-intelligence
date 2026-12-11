@@ -4,8 +4,9 @@ title: "AI-Powered Consumer Intelligence, Post-Sep 2025 GST Unit Economics, and 
 authors:
   - family-names: "Sharma"
     given-names: "Eaka"
-    affiliation: "Galgotias University (B.Tech CSE × Business Management)"
-version: "1.0.0"
-date-released: "2026-12-10"
+    affiliation: "Galgotias University"
+version: "1.0.1"
+doi: "10.5281/zenodo.25085628"
+date-released: "2026-12-11"
 url: "https://github.com/eakasharma/beauty-services-consumer-intelligence"
 license: MIT

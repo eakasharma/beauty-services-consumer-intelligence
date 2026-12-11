@@ -18,6 +18,6 @@ This site compiles the analytical reports and commercial strategy documentation 
 7. [Impact Evaluation](07_before_after_performance.qmd): SMB statistical power analysis, CUPED variance reduction, Bayesian decision certainty, and Panchang-controlled ITS.
 
 ## Code & Interactive Dashboard
-
+- Permanent archive: [doi.org/10.5281/zenodo.25085628](https://doi.org/10.5281/zenodo.25085628)
 - Source repository: [github.com/eakasharma/beauty-services-consumer-intelligence](https://github.com/eakasharma/beauty-services-consumer-intelligence)
 - All public pipelines run strictly on an audited synthetic dataset (`data/synthetic_twin/`). Real client records and financial ledgers remain offline.
