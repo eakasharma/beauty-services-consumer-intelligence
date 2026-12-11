@@ -1,0 +1,23 @@
+---
+title: "Beauty Services Consumer Intelligence & Growth Strategy"
+subtitle: "Unit Economics, Pricing Science, Probabilistic CLV & Causal Evaluation"
+author: "Eaka Sharma"
+date: "2026-12"
+---
+
+This site compiles the analytical reports and commercial strategy documentation for an urban Indian beauty services business operating under India's post-22 September 2025 GST structure (5% without Input Tax Credit) and the DPDP Act, 2023 / DPDP Rules, 2025.
+
+## Report Index
+
+1. [Business Diagnostic](01_business_diagnostic.qmd): Eight-pillar operational audit, chair-hour capacity utilization, and post-GST CM-PACH unit economics.
+2. [Consumer Research](02_consumer_research.qmd): Cochran FPC sampling, behavioral-bias calibrated Van Westendorp/NMS/Gabor-Granger pricing, and Hinglish aspect sentiment analysis.
+3. [Competitor Analysis](03_competitor_analysis.qmd): Three-tier 2-3 km catchment price parity, GBP trust velocity, and at-home aggregator substitution moat.
+4. [CLV & Customer Segmentation](04_customer_segmentation.qmd): Bayesian BG/NBD + Gamma-Gamma CLV, 90-day temporal holdout checks, and Bootstrap ARI stability.
+5. [Analytics Engine](05_ai_analytical_prototype.qmd): Panchang-aware demand forecasting (MASE), Kulczynski profit-weighted bundling, and read-only DuckDB SQL query routing.
+6. [Growth Strategy & Roadmap](06_growth_strategy.qmd): Utilization-first EBITDA operating leverage bridge, Guiltinan off-peak mixed bundling, and 30-60-90 day SOPs.
+7. [Impact Evaluation](07_before_after_performance.qmd): SMB statistical power analysis, CUPED variance reduction, Bayesian decision certainty, and Panchang-controlled ITS.
+
+## Code & Interactive Dashboard
+
+- Source repository: [github.com/eakasharma/beauty-services-consumer-intelligence](https://github.com/eakasharma/beauty-services-consumer-intelligence)
+- All public pipelines run strictly on an audited synthetic dataset (`data/synthetic_twin/`). Real client records and financial ledgers remain offline.
