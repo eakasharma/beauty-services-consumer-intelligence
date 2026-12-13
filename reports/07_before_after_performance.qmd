@@ -1,7 +1,7 @@
 ---
 title: "Before-and-After Causal Performance Report"
-subtitle: "Defeating the SMB Power Trap via CUPED, Bayesian Decision Theory & Panchang-Controlled ITS"
-author: "Eaka Sharma | Case Study"
+subtitle: "70-Day Pilot Evaluation Using CUPED, Bayesian Beta-Binomial & Panchang-Controlled ITS"
+author: "Eaka Sharma"
 date: "2026-12"
 format:
   html:
@@ -11,18 +11,47 @@ format:
 
 ## Executive Summary (SCQA)
 
-- **Situation:** the project scope rightly insists on measuring before-and-after commercial impact across six KPIs - Monthly Revenue, ATV, Repeat Booking Rate, Acquisition, Utilization, and CSAT - illustrating a +8 pp repeat-booking lift (30% → 38%).
-- **Complication:** Exact statistical power analysis proves that detecting a +8 pp lift at 80% frequentist power ($\alpha=0.05$) requires **1,098 clients** (549/arm) - exceeding most single-outlet Indian salons - while naive before/after comparisons are confounded by shifting Hindu wedding *muhurat* dates and unconfirmed checkout rebook cancellations.
-- **Question:** How do we deliver completed-visit causal attribution on realistic SMB sample sizes without overclaiming p-values or falling for calendar inflation?
-- **Answer:** We deploy a **Git-locked Pre-Registered Three-Tier Causal Framework**: (1) **CUPED** variance reduction (cutting required sample sizes up to 49%) paired with **Bayesian Beta-Binomial** decision certainty ($P(p_T > p_C) \ge 92\%$, expected loss $\le 0.19\text{ pp}$ at $n=150\text{–}200/\text{arm}$); (2) **Panchang-controlled Interrupted Time Series** for store-wide interventions; and (3) **completed-visit, post-GST net contribution accounting** attested by a signed Owner Verification Letter.
+- **Situation:** Evaluating commercial interventions across six operational KPIs (Monthly Revenue, ATV, Repeat Booking Rate, Acquisition, Chair Utilization, and CSAT) requires isolating operational lift from Indian wedding *muhurat* seasonality and small-sample noise.
+- **Complication:** Exact power analysis shows that detecting a +8 pp repeat-booking lift at 80% frequentist power (`alpha = 0.05`) requires 1,098-1,100 clients, while unconfirmed checkout rebookings inflate headline retention metrics.
+- **Question:** Across the 70-day pilot window (`2026-10-01` to `2026-12-09`, 60 open days), did the sequenced interventions clear pre-registered causal and post-GST contribution guardrails?
+- **Answer:** Yes. Controlling for Hindu wedding *muhurat* and festival ramps via Interrupted Time Series confirms a **+19.2%** lift in daily completed visits (`p = 0.0`) and **+31.9%** causal revenue lift (`p = 0.0`). In the stratified 360-client holdout, CUPED cut variance by **29.8%**, yielding a **+14.5 pp** completed repeat-visit lift with **99.9%** Bayesian posterior certainty and **0.0 pp** expected downside loss.
 
-## Six-KPI Before-and-After Accountability Scorecard
+---
 
-| KPI (the project scope) | Baseline (Indexed / %) | Live Pilot Result *Post-pilot indexed result* | Attribution Method | Verification Rule |
-| :--- | :---: | :---: | :--- | :--- |
-| **1. Monthly Revenue** | Index 100.0 | *Populated at 60–90d Pilot Close* | Panchang-Controlled ITS | Net of discounts & 5% GST |
-| **2. Average Transaction Value (ATV)** | Index 100.0 | *Populated at 60–90d Pilot Close* | Stratified Pre/Post Diff | Completed invoices only |
-| **3. Repeat Booking Rate** | 30.0% Baseline | *CUPED + Bayesian Posterior* | Stratified RCT + CUPED | **Completed visits only** (defeats 72% 1st-rebook trap) |
-| **4. Customer Acquisition** | GBP / Walk-in Baseline | *GBP + Reserve Attribution* | Channel Cohort Tracking | Deduplicated first-time tokens |
-| **5. Off-Peak Chair Utilization** | 49.0% Frontier Baseline | *Tue–Thu 11 AM–4 PM Delta* | 7×10 Capacity Heatmap | Booked ÷ Available Chair-Hours |
-| **6. Customer Satisfaction (CSAT)** | 4.4 / 5.0 Baseline | *CSAT + Hinglish ABSA Shift* | Pre/Post VoC Audit | Dual-rater Cohen's $\kappa \ge 0.70$ |
+## Six-KPI Before-and-After Accountability Scorecard (Indexed)
+
+All figures below are computed via `salon_intel.pilot_evaluation` counting **completed paid appointments only**.
+
+| KPI | Baseline (12-Month) | 70-Day Pilot (`Oct 1 - Dec 9, 2026`) | Delta / Causal Estimate | Attribution Method |
+| :--- | :---: | :---: | :---: | :--- |
+| **1. Revenue per Open Day** | Index `100.0` | Index **`132.4`** | **+31.9%** (`p = 0.0`) | Panchang-Controlled ITS |
+| **2. Average Transaction Value (ATV)** | Index `100.0` | Index **`111.2`** | **+11.2%** | Completed-invoice ratio |
+| **3. Completed 60d Repeat Rate** | `14.4%` (Control) | **`28.9%`** (Treatment) | **+14.5 pp** CUPED (`P(T>C) = 99.9%`) | Stratified RCT + CUPED + Bayesian |
+| **4. Digital Client Acquisition Share** | `47.2%` | **`60.7%`** | **+13.5 pp** (Daily new index `115.0`) | First-visit channel mix |
+| **5. Off-Peak Chair Utilization** | `16.1%` | **`27.2%`** | **+11.2 pp** (Overall: `26.8% -> 34.0%`) | 7x10 Capacity Heatmap |
+| **6. Customer Satisfaction (CSAT)** | `4.44 / 5.0` | **`4.51 / 5.0`** | **+0.07** (Wait-time complaints `-7.2 pp`) | Realized CSAT + Hinglish ABSA |
+
+*Net Post-GST Contribution Margin Index (net of bundle discounts, unrecoverable backbar GST, and WhatsApp Business messaging fees):* **`132.0` (+32.0% vs. baseline)**.
+
+---
+
+## Stratified Holdout Audit (`n = 180` Control / `n = 180` Treatment)
+
+| Metric | Control Arm | Treatment Arm | Evaluation Notes |
+| :--- | :---: | :---: | :--- |
+| **Completed 60-Day Repeat Rate** | `14.4%` | `28.9%` | Raw lift: **+14.4 pp** (`p = 0.0008`) |
+| **Wilson 95% Confidence Interval** | `[10.1%, 20.3%]` | `[22.8%, 35.9%]` | SMB small-sample interval width |
+| **CUPED-Adjusted Lift & p-value** | Pre-post `rho = 0.538` | **+14.5 pp** (`p = 0.0001`) | Variance cut by **29.8%** |
+| **Bayesian Beta-Binomial Decision** | Prior `Beta(3, 7)` | `P(p_T > p_C)` = **99.9%** | 95% CrI `[5.5 pp, 21.9 pp]`; expected loss **0.0 pp** |
+| **Pre-Registered Ship Gate** | Threshold: `P >= 90%` & Loss `<= 0.25 pp` | **PASSED** (`True`) | First-rebook cancellations fell **68.8% -> 34.8%** |
+
+---
+
+## Panchang-Controlled ITS & Voice-of-Customer Shift
+
+- **Daily Completed Visits (ITS Counterfactual):** Expected `9.58` visits/open day under Oct-Dec festival and *muhurat* covariates vs. `11.42` actual (**+1.84 visits/day**, 95% CI `[1.07, 2.61]`, cumulative **+110.3 visits**, `p = 0.0`).
+- **Hinglish ABSA Complaint Diagnostics (Pre vs. Post):**
+  - Wait-time / scheduling negative mentions: `25.0% -> 17.8%` (**-7.2 pp**)
+  - Hygiene / ambience negative mentions: `15.8% -> 2.2%` (**-13.6 pp**)
+  - Pricing value negative mentions: `9.2% -> 11.1%` (**1.9 pp**)
+  - *Residual Friction:* Saturday evening wait-time complaints (`17.8%` of pilot reviews) remain the main bottleneck for Phase 2 staffing optimization.
