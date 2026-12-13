@@ -1,0 +1,104 @@
+{
+  "scorecard_tier_b_indexed": {
+    "pilot_window": "2026-10-01 to 2026-12-09",
+    "pilot_open_days": 60,
+    "monthly_revenue_index_base100": 132.4,
+    "panchang_its_causal_revenue_lift_pct": 31.9,
+    "panchang_its_causal_visits_lift_pct": 19.2,
+    "panchang_its_visits_p_value": 0.0,
+    "atv_index_base100": 111.2,
+    "atv_lift_pct": 11.2,
+    "net_cm_index_base100": 132.0,
+    "net_cm_lift_pct": 32.0,
+    "overall_utilization_baseline_pct": 26.8,
+    "overall_utilization_pilot_pct": 34.0,
+    "overall_utilization_delta_pp": 7.2,
+    "offpeak_utilization_baseline_pct": 16.1,
+    "offpeak_utilization_pilot_pct": 27.2,
+    "offpeak_utilization_delta_pp": 11.2,
+    "first_rebook_cancel_baseline_pct": 68.8,
+    "first_rebook_cancel_pilot_pct": 34.8,
+    "first_rebook_cancel_delta_pp": -34.0,
+    "digital_acquisition_share_baseline_pct": 47.2,
+    "digital_acquisition_share_pilot_pct": 60.7,
+    "digital_acquisition_share_delta_pp": 13.5,
+    "new_clients_per_day_index_base100": 115.0,
+    "csat_baseline": 4.44,
+    "csat_pilot": 4.51,
+    "csat_delta": 0.07
+  },
+  "rct_cuped_bayesian_audit": {
+    "n_control": 180,
+    "n_treatment": 180,
+    "control_repeat_pct": 14.4,
+    "treatment_repeat_pct": 28.9,
+    "raw_lift_pp": 14.4,
+    "control_wilson_ci95": [
+      10.1,
+      20.3
+    ],
+    "treatment_wilson_ci95": [
+      22.8,
+      35.9
+    ],
+    "raw_p_value": 0.0008,
+    "cuped_lift_pp": 14.5,
+    "cuped_p_value": 0.0001,
+    "pre_post_correlation_rho": 0.538,
+    "cuped_variance_reduction_pct": 29.8,
+    "bayes_prob_t_gt_c_pct": 99.9,
+    "bayes_prob_lift_ge_3pp_pct": 99.4,
+    "bayes_cri95_pp": [
+      5.5,
+      21.9
+    ],
+    "expected_downside_loss_pp": 0.0,
+    "passes_pre_registered_ship_gate": true
+  },
+  "panchang_its_visits": {
+    "pre_pilot_days": 365,
+    "post_pilot_open_days": 60,
+    "counterfactual_avg_daily": 9.58,
+    "actual_avg_daily": 11.42,
+    "avg_daily_causal_lift": 1.84,
+    "relative_causal_lift_pct": 19.2,
+    "cumulative_incremental_units": 110.3,
+    "ci95_low_daily": 1.07,
+    "ci95_high_daily": 2.61,
+    "its_p_value": 0.0
+  },
+  "panchang_its_revenue_relative_pct": 31.9,
+  "panchang_its_revenue_p_value": 0.0,
+  "hinglish_absa_complaint_shift": {
+    "service_quality": {
+      "baseline_negative_pct": 0.0,
+      "pilot_negative_pct": 0.0,
+      "delta_pp": 0.0
+    },
+    "hygiene_ambience": {
+      "baseline_negative_pct": 15.8,
+      "pilot_negative_pct": 2.2,
+      "delta_pp": -13.6
+    },
+    "staff_behavior": {
+      "baseline_negative_pct": 15.8,
+      "pilot_negative_pct": 0.0,
+      "delta_pp": -15.8
+    },
+    "wait_time_scheduling": {
+      "baseline_negative_pct": 25.0,
+      "pilot_negative_pct": 17.8,
+      "delta_pp": -7.2
+    },
+    "pricing_value": {
+      "baseline_negative_pct": 9.2,
+      "pilot_negative_pct": 11.1,
+      "delta_pp": 1.9
+    },
+    "product_authenticity": {
+      "baseline_negative_pct": 8.3,
+      "pilot_negative_pct": 2.2,
+      "delta_pp": -6.1
+    }
+  }
+}
