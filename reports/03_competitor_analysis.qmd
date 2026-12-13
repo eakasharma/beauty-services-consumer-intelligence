@@ -2,7 +2,7 @@
 title: "Hyperlocal Competitor Analysis"
 subtitle: "3-Tier Catchment Parity, GBP Trust Velocity & At-Home Aggregator Moat Audit"
 author: "Eaka Sharma | Case Study"
-date: "2026-12"
+date: "2026-12-13"
 format:
   html:
     toc: true

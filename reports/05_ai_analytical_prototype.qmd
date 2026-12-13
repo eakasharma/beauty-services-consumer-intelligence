@@ -2,7 +2,7 @@
 title: "AI-Assisted Analytical Prototype"
 subtitle: "Panchang Demand Forecasting, Kulczynski Basket Mining & Read-Only SQL SQL Copilot"
 author: "Eaka Sharma | Portfolio"
-date: "2026-12"
+date: "2026-12-13"
 format:
   html:
     toc: true

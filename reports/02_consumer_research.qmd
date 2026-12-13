@@ -2,7 +2,7 @@
 title: "Consumer Research & Pricing Science Report"
 subtitle: "Cochran FPC Sampling, Behavioral-Bias Calibrated Pricing & MuRIL/Hinglish ABSA"
 author: "Eaka Sharma | Case Study"
-date: "2026-12"
+date: "2026-12-13"
 format:
   html:
     toc: true

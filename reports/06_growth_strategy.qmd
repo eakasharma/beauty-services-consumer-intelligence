@@ -2,7 +2,7 @@
 title: "Growth Strategy & 30-60-90 Implementation Roadmap"
 subtitle: "Utilization-First Operating Leverage, Guiltinan Mixed Bundling & Post-Pilot Outcomes"
 author: "Eaka Sharma"
-date: "2026-12"
+date: "2026-12-13"
 format:
   html:
     toc: true

@@ -2,7 +2,7 @@
 title: "Beauty Services Consumer Intelligence & Growth Strategy"
 subtitle: "Unit Economics, Pricing Science, Probabilistic CLV & Causal Evaluation"
 author: "Eaka Sharma"
-date: "2026-12"
+date: "2026-12-13"
 ---
 
 This site compiles the analytical reports and commercial strategy documentation for an urban Indian beauty services business operating under India's post-22 September 2025 GST structure (5% without Input Tax Credit) and the DPDP Act, 2023 / DPDP Rules, 2025.

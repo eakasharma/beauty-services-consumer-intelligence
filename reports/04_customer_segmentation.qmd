@@ -2,7 +2,7 @@
 title: "Customer Segmentation & Probabilistic CLV Report"
 subtitle: "Bayesian BG/NBD + Gamma-Gamma CLV, 90-Day Holdout Audit & Post-GST Commercial Playbooks"
 author: "Eaka Sharma | Case Study"
-date: "2026-12"
+date: "2026-12-13"
 format:
   html:
     toc: true
